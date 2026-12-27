@@ -1,0 +1,25 @@
+# Dependencies & Build Outputs
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment & Local Secrets (Keep .env.example tracked)
+.env*
+!.env.example
+
+# Platform & Editor Metadata
+.aistudio/
+public/assets/aistudio/
+.DS_Store
+Thumbs.db
+*.log
+.drive-cache/
+
+# Android Signing & Build Artifacts (never commit keystores or passwords)
+android/keystore.properties
+*.jks
+*.keystore
+android/app/build/
+android/build/
+

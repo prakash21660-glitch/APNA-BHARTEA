@@ -1,11 +1,33 @@
-<div align="center">
+# BHARTEA.600K — IIT JEE Prep PWA
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Offline-ready Physics, Chemistry & Mathematics practice, PYQ vault, CBT mock tests, study store, and coin rewards built with Vite, React, TypeScript, and Tailwind CSS.
 
-  <h1>Built with AI Studio</h2>
+## Folder Structure
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```text
+├── public/                 # PWA manifest, Service Worker, icons, policy HTML pages
+├── src/
+│   ├── assets/             # Bundled app images
+│   ├── components/         # UI views, Drill/Test/Store/Library/Game screens
+│   ├── data/               # Curriculum, PYQ banks, mentor posts, store books
+│   ├── utils/              # Storage, PDF/audio helpers, network detection
+│   ├── App.tsx             # Root router & state orchestration
+│   ├── main.tsx            # Entry point & Service Worker registration
+│   └── types.ts            # Shared TypeScript interfaces
+├── .env.example            # Public environment variable template
+└── vite.config.ts          # Vite bundler configuration
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Setup
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+Verify production build and TypeScript checks:
+
+```bash
+npm run lint
+npm run build
+```

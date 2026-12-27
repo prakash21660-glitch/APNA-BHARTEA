@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BHARTEA.600K</string>
+    <string name="title_activity_main">BHARTEA.600K</string>
+    <string name="package_name">edu.gurukulbhartea.app</string>
+    <string name="custom_url_scheme">edu.gurukulbhartea.app</string>
+</resources>

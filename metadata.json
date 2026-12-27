@@ -1,0 +1,8 @@
+{
+  "name": "APNA BHARTEA ",
+  "description": "IIT JEE // APNA BHARTEA // BHARTEA CLASS ROOM // BHARTEA.500K",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

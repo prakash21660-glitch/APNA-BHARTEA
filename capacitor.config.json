@@ -1,0 +1,13 @@
+{
+  "appId": "edu.gurukulbhartea.app",
+  "appName": "BHARTEA.600K",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

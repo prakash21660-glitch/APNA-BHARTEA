@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <script>
+      (function() {
+        var suppress = function(e) {
+          if (e && (e.message?.indexOf('WebSocket') !== -1 || e.filename?.indexOf('@vite/client') !== -1)) {
+            e.stopImmediatePropagation?.();
+            e.preventDefault?.();
+            return true;
+          }
+        };
+        window.addEventListener('error', suppress, true);
+        window.addEventListener('unhandledrejection', function(e) {
+          if (e && e.reason && String(e.reason).indexOf('WebSocket') !== -1) {
+            e.stopImmediatePropagation?.();
+            e.preventDefault?.();
+          }
+        }, true);
+      })();
+    </script>
+    <title>BHARTEA.600K — Master Physics, Chemistry & Mathematics</title>
+    <meta
+      name="description"
+      content="Master Physics, Chemistry & Mathematics with sequential chapter-wise drills, accuracy analysis, bookmarks, and classroom notes."
+    />
+    <meta name="theme-color" content="#06080F" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="BHARTEA.600K" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta property="og:title" content="BHARTEA.600K — Master Physics, Chemistry & Mathematics" />
+    <meta
+      property="og:description"
+      content="Master Physics, Chemistry & Mathematics with sequential chapter-wise drills, accuracy analysis, bookmarks, and classroom notes."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-CveIDik8.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="modulepreload" crossorigin href="/assets/icons-vendor-dCr2CR1i.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-B07lN_bd.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-l72PKGDX.js">
+    <link rel="modulepreload" crossorigin href="/assets/apiBase-CCwDVR7P.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-DdBB-4Xk.js">
+    <link rel="modulepreload" crossorigin href="/assets/FloatingSectionAdminButton-YrPcA1TF.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-trQx9snk.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body class="bg-[#06080F] text-slate-100 antialiased selection:bg-amber-400/30 selection:text-amber-200">
+    <div id="root"></div>
+  </body>
+</html>
